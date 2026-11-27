@@ -1031,7 +1031,7 @@ export const Home = () => {
           <p className="text-[#6BC043] font-semibold hidden sm:block">{tx.footer.tagline}</p>
           <p className="text-gray-500">
             {tx.footer.madeBy}{" "}
-            <a href="https://vyaxsolutions.com" target="_blank" rel="noopener noreferrer"
+            <a href="https://websitedesign.vyaxsolutions.com" target="_blank" rel="noopener noreferrer"
               className="font-black hover:opacity-80 transition-opacity" style={{ color: "#008A8F" }}>
               VYAX
             </a>
